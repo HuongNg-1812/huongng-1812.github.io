@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Chính sách bảo mật | MyEx Tool</title><meta name="description" content="Cách MyEx Tool sử dụng Gmail, xử lý dữ liệu, quản lý quyền truy cập và quyền của người dùng."><link rel="stylesheet" href="style.css"></head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header><nav><a class="brand" href="index.html"><span class="brandmark" aria-hidden="true">ME</span> MyEx Tool</a><div class="navlinks"><a href="index.html">Giới thiệu</a><a href="privacy.html" aria-current="page">Bảo mật</a><a href="terms.html">Điều khoản</a></div></nav></header>
+<main id="main"><article class="paper">
+<h1>Chính sách bảo mật</h1>
+<p class="muted">MyEx Tool · Cập nhật ngày 30/12/2026</p>
+<p class="langlinks"><a href="#en">English version ↓</a></p>
+<div class="notice">MyEx Tool chỉ xin quyền gửi Gmail. Người dùng lựa chọn tài khoản gửi, kiểm tra nội dung và xác nhận lệnh gửi; công cụ không xin quyền đọc hộp thư.</div>
+
+<h2>1. Phạm vi và người vận hành</h2>
+<p>MyEx Tool là tiện ích độc lập cho Microsoft Excel trên Windows, do Huong.Ng phát triển và quản lý cho một nhóm người dùng được cấp ID. Chính sách áp dụng cho tiện ích, hệ thống cấp quyền sử dụng và website giới thiệu này. Liên hệ người vận hành qua <a href="mailto:nani.duo1812@gmail.com">nani.duo1812@gmail.com</a>.</p>
+<p>Người vận hành quản lý dữ liệu cấp ID. Đối với hồ sơ nghiệp vụ, người dùng và tổ chức có liên quan quyết định dữ liệu được sử dụng, mục đích và người nhận. Vai trò và nghĩa vụ pháp lý của từng bên phụ thuộc vào hoạt động xử lý thực tế và pháp luật áp dụng, không chỉ dựa trên tên gọi tại chính sách này.</p>
+
+<h2>2. Dữ liệu và mục đích xử lý</h2>
+<ul>
+<li><strong>Dữ liệu nghiệp vụ:</strong> workbook, sheet, vùng dữ liệu, giá trị ô, mẫu tài liệu, danh sách người nhận, tiêu đề, nội dung thư, tệp đính kèm và mật khẩu tài liệu do người dùng chọn hoặc tạo. Tiện ích xử lý các dữ liệu cần thiết để xuất tài liệu, in, chuẩn bị thư hoặc gửi theo yêu cầu.</li>
+<li><strong>Kết nối Gmail:</strong> phạm vi Google OAuth được yêu cầu là <code>https://www.googleapis.com/auth/gmail.send</code>. Sau khi người dùng xem trước và xác nhận, thư gồm địa chỉ To/CC/BCC, tiêu đề, nội dung và tệp đính kèm được chuyển trực tiếp tới Gmail API để gửi bằng tài khoản Google được chọn. Gmail trả về mã thư khi chấp nhận yêu cầu. Tiện ích nhận token OAuth để thực hiện lệnh gửi, không yêu cầu mật khẩu Google, không xin quyền đọc hay xóa thư, quản lý hộp thư, danh bạ hoặc Google Drive.</li>
+<li><strong>Cấp quyền sử dụng:</strong> hệ thống quản lý ID xử lý ID, tên người dùng, mật khẩu MyEx riêng do quản trị viên cấp, mã thiết bị dạng băm, tên thiết bị, thông tin xác thực, phiên bản, thời điểm đăng ký/xác minh và trạng thái cấp quyền/cập nhật. Các dữ liệu này cần cho việc xác thực, kiểm soát thiết bị, hỗ trợ và duy trì quyền sử dụng. Nếu không cung cấp thông tin xác thực cần thiết, người dùng không thể sử dụng các chức năng yêu cầu ID.</li>
+<li><strong>Nhật ký và hỗ trợ:</strong> tiện ích tạo nhật ký hoạt động, báo cáo kết quả và lịch sử chống gửi trùng; hệ thống cấp quyền ghi nhận kết quả xác minh để hỗ trợ, phát hiện lỗi và bảo vệ quyền truy cập. Nếu liên hệ hỗ trợ, người vận hành nhận thông tin liên hệ và nội dung người dùng chủ động cung cấp. Không gửi mật khẩu, token hoặc hồ sơ mật qua email hỗ trợ.</li>
+</ul>
+<p>Việc kết nối Gmail là tùy chọn và cần người dùng cấp quyền Google. Việc sử dụng hồ sơ của người khác cần có căn cứ xử lý hợp pháp và quyền hạn phù hợp; sự đồng ý cấp quyền Gmail của người gửi không thay thế căn cứ đó.</p>
+
+<h2>3. Lưu trữ và biện pháp bảo vệ</h2>
+<p>Hồ sơ nghiệp vụ được xử lý trên máy Windows. File xuất, danh sách gửi, báo cáo, nhật ký và lịch sử gửi trùng (mã băm nội dung/tệp, thời điểm, mã thư Gmail) được lưu tại máy hoặc thư mục người dùng chọn. Nếu thư mục thuộc dịch vụ đồng bộ, việc đồng bộ phụ thuộc vào dịch vụ và cấu hình của người dùng. Những file kết quả hoặc nhật ký không mặc nhiên được mã hóa.</p>
+<p>Refresh token Google, mẫu email đã lưu, phiên MyEx ghi nhớ và kho mật khẩu tài liệu do tiện ích lưu được bảo vệ bằng Windows DPAPI theo tài khoản Windows hiện tại. Access token Gmail được dùng trong phiên chạy. Việc truyền tới Gmail và dịch vụ cấp quyền dùng kết nối HTTPS. Hệ thống cấp quyền không nhận nội dung thư, tệp đính kèm, mật khẩu tài liệu hay token Gmail.</p>
+<p>Dữ liệu cấp quyền được lưu trong Google Apps Script Script Properties và bảng quản trị riêng. Phiên xác thực phía máy chủ sử dụng giá trị băm; mật khẩu MyEx dùng để xác thực cũng được lưu dưới dạng có thể xem lại trong hệ thống quản trị hiện hành. Đây không phải mật khẩu Gmail. Người dùng không nên dùng lại mật khẩu MyEx ở bất kỳ dịch vụ nào khác. Người vận hành hạn chế quyền truy cập vào hệ thống quản trị và người dùng cần bảo vệ tài khoản Windows, Gmail, thiết bị và thư mục lưu tài liệu. Không biện pháp kỹ thuật nào bảo đảm loại bỏ mọi rủi ro.</p>
+
+<h2>4. Bên nhận dữ liệu và dịch vụ bên ngoài</h2>
+<ul>
+<li>Google xử lý quyền OAuth, gửi thư Gmail và lưu trữ thông tin cấp quyền trên Google Apps Script. Thư và tệp đính kèm tới các địa chỉ người nhận đã được người dùng chọn.</li>
+<li>Google Drive có thể cung cấp gói cập nhật đã ký; GitHub có thể cung cấp thành phần hỗ trợ PDF từ nguồn phát hành chính thức. Các yêu cầu kết nối có thể tạo dữ liệu kỹ thuật do nhà cung cấp xử lý.</li>
+<li>Website này là trang tĩnh trên GitHub Pages, không có biểu mẫu thu thập dữ liệu, quảng cáo hoặc mã phân tích truy cập của MyEx Tool. Dịch vụ lưu trữ có thể xử lý địa chỉ IP, nhật ký kỹ thuật hoặc dữ liệu trình duyệt.</li>
+</ul>
+<p>Các nhà cung cấp trên có thể xử lý dữ liệu ở ngoài Việt Nam theo điều khoản, chính sách và hạ tầng của họ. Việc chuyển và xử lý dữ liệu cần tuân thủ các nghĩa vụ pháp luật áp dụng cho từng bên. Tham khảo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a> và <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Chính sách quyền riêng tư của GitHub</a>.</p>
+<p>MyEx Tool không bán dữ liệu người dùng, không sử dụng dữ liệu nhận từ Google APIs để quảng cáo, huấn luyện mô hình AI hoặc khai thác cho mục đích không liên quan. Người vận hành không xem nội dung Gmail hoặc tệp đính kèm thông qua hệ thống cấp ID. Việc sử dụng và chuyển thông tin nhận từ Google APIs tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> và <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace user data and developer policy</a>, bao gồm các giới hạn Limited Use. Dữ liệu Google chỉ được dùng và chuyển trong phạm vi cần thiết cho chức năng đã được người dùng cho phép hoặc trường hợp khác được chính sách Google và pháp luật cho phép.</p>
+
+<h2>5. Thời gian lưu giữ và cách quản lý dữ liệu</h2>
+<ul>
+<li><strong>Tệp và nhật ký cục bộ:</strong> các tệp và lịch sử cục bộ có thể được giữ cho đến khi người dùng chủ động xóa. Bản hiện hành không có lịch xóa tự động toàn bộ dữ liệu. Người dùng có thể xóa file kết quả, CSV, báo cáo ở thư mục đã chọn; xóa mẫu mail bằng chức năng quản lý mẫu; hoặc liên hệ hỗ trợ để xác định dữ liệu cục bộ cần dọn. Thư mục dữ liệu ứng dụng là <code>%LOCALAPPDATA%\NaNi Duo\MyEx Tool</code>. Tệp <code>sent.tsv</code> là lịch sử chống gửi trùng; xóa lịch sử này sẽ làm mất khả năng đối chiếu các thư đã ghi nhận trước đó. Tệp <code>activity.tsv</code> là nhật ký hoạt động. Việc gỡ tiện ích không tự động xóa mọi dữ liệu đã lưu.</li>
+<li><strong>Kết nối Google:</strong> lệnh <strong>Ngắt kết nối Gmail</strong> trong MyEx Tool xóa token Gmail lưu cục bộ của ID đang dùng và gửi yêu cầu thu hồi token tới Google nếu có. Người dùng cũng có thể thu hồi trực tiếp qua <a href="https://myaccount.google.com/connections">Google Account connections</a>. Nếu cần, kiểm tra tại Google để xác nhận quyền đã bị thu hồi. Việc ngắt kết nối không xóa thư đã gửi, tệp đã xuất hoặc bản sao thư tại hộp thư người nhận.</li>
+<li><strong>Dữ liệu cấp quyền:</strong> hồ sơ được giữ trong thời gian cần thiết để quản lý quyền sử dụng, xác minh, hỗ trợ hoặc giải quyết nghĩa vụ hợp pháp. Nhật ký xác minh chính trong hệ thống hiện hành có giới hạn tối đa 35 mục, có thể ít hơn do giới hạn dung lượng. Hồ sơ ID không có thời hạn xóa tự động: khi chấm dứt quyền sử dụng hoặc nhận yêu cầu xóa, người vận hành xem xét thu hồi quyền và xử lý dữ liệu không còn cần thiết theo quy trình thủ công, trừ thông tin cần giữ có căn cứ hợp pháp. Bản sao, lịch sử phiên bản và nhật ký của nhà cung cấp có thể tuân theo cơ chế lưu giữ riêng.</li>
+</ul>
+
+<h2>6. Quyền của người dùng và yêu cầu bảo mật</h2>
+<p>Trong phạm vi pháp luật áp dụng, chủ thể dữ liệu có thể yêu cầu biết thông tin được xử lý, truy cập, cung cấp bản sao, chỉnh sửa, xóa, hạn chế hoặc phản đối xử lý, rút lại sự đồng ý, khiếu nại và thực hiện các quyền hợp pháp khác.</p>
+<ol>
+<li>Gửi email tới <a href="mailto:nani.duo1812@gmail.com">nani.duo1812@gmail.com</a>, ghi tiêu đề <strong>MyEx Tool – Yêu cầu dữ liệu</strong>, cung cấp ID MyEx (nếu có), loại yêu cầu, thông tin liên hệ và nội dung cần xử lý. Không gửi mật khẩu hoặc token.</li>
+<li>Người vận hành có thể yêu cầu thông tin xác minh phù hợp để ngăn truy cập hoặc xóa dữ liệu trái phép. Yêu cầu được phản hồi và xử lý theo thời hạn pháp luật áp dụng; trường hợp không thể thực hiện toàn bộ hoặc cần thêm thông tin, người vận hành thông báo lý do theo quy định.</li>
+<li>Đối với hồ sơ nghiệp vụ do tổ chức/người dùng quản lý hoặc dữ liệu Gmail thuộc tài khoản Google, liên hệ bên quản lý dữ liệu tương ứng. Người vận hành hỗ trợ trong phạm vi thông tin và quyền kiểm soát thực tế của mình. Việc đóng ID không tự động thu hồi quyền Gmail trên máy hoặc xóa các bản sao bên ngoài hệ thống cấp quyền.</li>
+</ol>
+<p>Nếu nghi ngờ có sự cố bảo mật, liên hệ ngay qua email trên. Theo tình huống thực tế, người vận hành xem xét hạn chế truy cập, thu hồi phiên, phối hợp với người dùng và thông báo cho các bên hoặc cơ quan có thẩm quyền khi pháp luật yêu cầu. Người dùng có thể ngắt quyền Gmail tại Google và thông báo người quản lý dữ liệu của tổ chức nếu xảy ra gửi nhầm hoặc lộ thông tin.</p>
+
+<h2>7. Thay đổi chính sách</h2>
+<p>Trang này thể hiện cách vận hành hiện tại. Nếu thay đổi mục đích hoặc phạm vi sử dụng dữ liệu Google, người vận hành cập nhật thông tin và yêu cầu sự đồng ý mới khi cần trước khi áp dụng cách xử lý mới. Chính sách này không làm giảm các quyền hoặc nghĩa vụ bắt buộc theo pháp luật.</p>
+
+<section class="language" id="en" lang="en">
+<h2>Privacy Policy (English)</h2>
+<p class="muted">Last updated: December 30, 2026 · Operator: Huong.Ng</p>
+<div class="notice">MyEx Tool requests Gmail sending permission only. Users select their sending account, review the message and confirm the send. The app does not request permission to read their mailbox.</div>
+
+<h2>1. Scope and operator</h2>
+<p>MyEx Tool is an independent Windows add-in for Microsoft Excel, developed and operated by Huong.Ng for a limited group of users with issued MyEx IDs. This policy covers the add-in, license administration service and informational website. Contact the operator at <a href="mailto:nani.duo1812@gmail.com">nani.duo1812@gmail.com</a>.</p>
+<p>The operator manages license-account data. Users and their relevant organizations decide which business records to use, for what purpose and for which recipients. Each party's legal role and obligations depend on actual processing and applicable law, not solely on labels in this policy.</p>
+
+<h2>2. Data and purposes</h2>
+<ul>
+<li><strong>Business data:</strong> selected workbooks, sheets, ranges, cell values, templates, recipient lists, email subjects and bodies, attachments and document passwords supplied or generated by the user. The app processes what is needed to export, print, prepare or send documents as requested.</li>
+<li><strong>Gmail:</strong> the OAuth scope requested is <code>https://www.googleapis.com/auth/gmail.send</code>. After review and confirmation, the app transmits the To/CC/BCC addresses, subject, body and attachments directly to the Gmail API to send from the selected Google account. Gmail returns a message ID when it accepts a send request. The app receives OAuth tokens to send messages, does not request Google account passwords and does not request mailbox read, delete or management, contacts or Google Drive scopes.</li>
+<li><strong>License administration:</strong> MyEx ID, user name, separate MyEx-issued password, hashed device identifier, device name, authentication/session information, software version, registration and verification times, and license/update status are processed for authentication, device control, support and access administration. Required authentication data are necessary to use ID-protected features.</li>
+<li><strong>Logs and support:</strong> the desktop app creates activity logs, result reports and duplicate-send history; the licensing service records verification outcomes for troubleshooting and access protection. The operator receives contact information and any details voluntarily provided in support requests. Do not send passwords, tokens or confidential business records in support emails.</li>
+</ul>
+<p>Connecting Gmail is optional and requires the user's Google authorization. Processing other people's records requires an appropriate lawful basis and authorization; the sender's Gmail consent does not replace that requirement.</p>
+
+<h2>3. Storage and safeguards</h2>
+<p>Business records are processed on the Windows computer. Outputs, manifests, reports, logs and duplicate-send history (message/attachment fingerprints, timestamps and Gmail message IDs) are stored on the computer or in a folder selected by the user. A synchronized folder may be uploaded by the user's configured synchronization service. Outputs and logs are not automatically encrypted.</p>
+<p>Stored Google refresh tokens, saved mail templates, remembered MyEx sessions and saved document-password stores are protected by Windows DPAPI for the current Windows user. Gmail access tokens are used during the session. Connections to Gmail and the licensing service use HTTPS. The licensing service does not receive message bodies, attachments, document passwords or Gmail tokens.</p>
+<p>License records are stored in Google Apps Script Script Properties and a private administrator spreadsheet. Server-side session verification uses a hashed value. The current administrator system also stores a retrievable copy of the MyEx-issued password for administrator display, separate from its verification hash; this is not the Google password. Never reuse a MyEx password for another service. The operator restricts administrative access. Users should protect their Windows and Google accounts, devices and output folders. No technical measure eliminates every security risk.</p>
+
+<h2>4. Recipients, service providers and Limited Use</h2>
+<ul>
+<li>Google processes OAuth authorization, Gmail sending and Apps Script license administration. Messages and attachments go to the recipients selected by the user.</li>
+<li>Google Drive may serve signed update packages, and GitHub may serve PDF components from official publisher releases. Connections can generate technical data processed by those providers.</li>
+<li>The static informational site is hosted on GitHub Pages and contains no data-collection forms, advertisements or MyEx analytics scripts. Hosting infrastructure may process IP addresses, technical logs or browser information.</li>
+</ul>
+<p>These providers may process data outside Vietnam according to their infrastructure and policies. Applicable cross-border processing obligations depend on each party's actual activities. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's Privacy Statement</a>.</p>
+<p>MyEx Tool does not sell user data, use Google API data for advertising, AI model training or unrelated purposes. The administrator does not access Gmail message content or attachments through the license administration service. MyEx Tool's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> and the <a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy">Google Workspace user data and developer policy</a>, including the Limited Use requirements. Google user data is used and transferred only as necessary for authorized features or as otherwise permitted by Google's policies and applicable law.</p>
+
+<h2>5. Retention and data management</h2>
+<ul>
+<li><strong>Local files and history:</strong> files and local history may remain until the user deletes them. The current version does not automatically erase all local data on a schedule. Delete outputs, CSVs and reports in their chosen folders; remove saved email templates using template management; or contact support to identify remaining local data. The application data folder is <code>%LOCALAPPDATA%\NaNi Duo\MyEx Tool</code>. <code>sent.tsv</code> contains duplicate-send history. Deleting it removes the corresponding ability to check previous recorded sends. <code>activity.tsv</code> is the activity log. Uninstalling the add-in does not erase all saved data automatically.</li>
+<li><strong>Google connection:</strong> the Disconnect Gmail command (Ngắt kết nối Gmail) removes locally stored Gmail credentials for the current MyEx ID and attempts to revoke the Google token when available. Users may also revoke access using <a href="https://myaccount.google.com/connections">Google Account connections</a> and verify revocation there. Disconnecting does not delete sent email, exported files or recipients' copies.</li>
+<li><strong>License data:</strong> records are retained as necessary for access administration, verification, support or lawful obligations. The current main verification log is limited to at most 35 entries, or fewer due to its storage cap. License records do not have automatic deletion timers. When access ends or a deletion request is received, the operator reviews revocation and manually handles data no longer needed, subject to justified lawful retention. Provider backups, revision history and logs may follow separate retention mechanisms.</li>
+</ul>
+
+<h2>6. User rights and security requests</h2>
+<p>Subject to applicable law, individuals may request information about processing, access, copies, correction, deletion, restriction or objection, withdrawal of consent, complaints and other lawful rights.</p>
+<ol>
+<li>Email <a href="mailto:nani.duo1812@gmail.com">nani.duo1812@gmail.com</a> with the subject <strong>MyEx Tool – Data request</strong>, your MyEx ID if applicable, contact information, type of request and relevant details. Do not include passwords or tokens.</li>
+<li>The operator may verify identity as appropriate to prevent unauthorized access or deletion. Requests are acknowledged and handled within applicable legal time limits; where more information is needed or a request cannot be completed in full, the operator explains why as required.</li>
+<li>For business records managed by an organization or user, or Gmail data held in a Google account, contact that relevant data manager. The operator assists within the actual scope of the information and systems it controls. Closing a MyEx ID does not automatically revoke local Gmail authorization or erase copies outside the licensing service.</li>
+</ol>
+<p>Report suspected security incidents to the operator promptly. According to the incident, the operator considers restricting access, revoking sessions, coordinating with users and notifying relevant parties or authorities as required by law. Users may revoke Gmail permissions at Google and should notify their organization's data manager about misdirected messages or exposure of confidential records.</p>
+
+<h2>7. Policy changes</h2>
+<p>This page describes current practices. If the scope or purpose of Google data use changes, the operator updates the disclosures and obtains renewed consent when required before applying the new practices. Nothing in this policy diminishes mandatory legal rights or obligations.</p>
+</section>
+
+</article></main>
+<footer><div class="foot"><span>MyEx Tool · Created by Huong.Ng</span><span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></span></div></footer>
+</body></html>
